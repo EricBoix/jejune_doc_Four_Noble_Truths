@@ -93,7 +93,6 @@ jejune neo4j delete $RESULTS_DIR
 jejune neo4j stats --assert 0/0
 
 jejune graph extract `pwd` \
-  --load_json_document /data/original_data/250_BCE_-_Dhammacakkappavattana_Sutta_Four_Noble_Truths_Wikipedia_translation_-_Headers_as_LangChain_document.json \
   --load_json_document /data/original_data/250_BCE_-_Dhammacakkappavattana_Sutta_Four_Noble_Truths_Wikipedia_translation_-_Sentences_as_LangChain_document.json
 
 jejune neo4j stats --assert 24/53
