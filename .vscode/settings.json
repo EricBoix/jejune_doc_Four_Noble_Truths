@@ -6,7 +6,28 @@
             "description": "Words used the Four Noble Truths",
             "addWords": true
         },
-        "Four_Noble_Truths": true
+        "Four_Noble_Truths": true,
+        "pali-words": {
+            "name": "pali",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-cspell-dictionary.txt",
+            "description": "Words in pali",
+            "addWords": true
+        },
+        "pali": true,
+        "pali-and-sanskrit-words": {
+            "name": "pali_and_sanskrit",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-and-sanskrit-cspell-dictionary.txt",
+            "description": "Words in both pali and sanskrit",
+            "addWords": true
+        },
+        "pali_and_sanskrit": true,
+        "technical-words": {
+            "name": "technical",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/technical-cspell-dictionary.txt",
+            "description": "Technical terms",
+            "addWords": true
+        },
+        "technical": true
     },
     "[markdown]": {
         "editor.wordWrap": "bounded",
