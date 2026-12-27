@@ -1,3 +1,7 @@
+# Four Noble Truths
+
+## The four truths
+
 The four truths are
 
 - Dukkha (not being at ease, 'suffering') is an innate characteristic of transient existence; nothing is forever, this is painful;

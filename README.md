@@ -38,7 +38,9 @@ export RESULTS_DIR=`pwd`/result_data
 
 ### pdf conversion
 
-This is a special case where the is no need for `pdf` conversion since the original data is here in a markdown format.
+There is no `pdf` here: the original data is a markdown text, as in `jejune_doc_Rob_Burbea`. The converter in `Convert/` reads it with `MarkdownToDocument` and writes the annotated markdown (`result_data/..._-_local_converter_annotated.md`), whose reference comments (`<!-- ref 1:2.1 -->`) are the only source of the references: the splitters refuse a markdown without them. The original holds two headers (the title and a chapter) that the converter needs: it leaves out any text that no chapter holds.
+
+The bullets of the original are written by the converter as paragraphs (one sentence each): their text is unchanged.
 
 ### Preparation: splitting original text in chunks
 
