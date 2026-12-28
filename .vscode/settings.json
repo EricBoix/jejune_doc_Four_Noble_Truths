@@ -14,6 +14,13 @@
             "addWords": true
         },
         "pali": true,
+        "sanskrit-words": {
+            "name": "sanskrit",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/sanskrit-cspell-dictionary.txt",
+            "description": "Words in sanskrit",
+            "addWords": true
+        },
+        "sanskrit": true,
         "pali-and-sanskrit-words": {
             "name": "pali_and_sanskrit",
             "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-and-sanskrit-cspell-dictionary.txt",
